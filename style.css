@@ -72,3 +72,10 @@ footer p{font-size:1.1rem}
 .hb{padding:18px var(--gap) 14px}.logo small{font-size:1.05rem}
 .top{font-size:1.2rem;padding:6px 12px}
 }
+
+/* Seal logo */
+.logo{display:inline-flex;align-items:center;gap:20px;text-align:left}
+.logo .lt{display:block;min-width:0}
+.seal{width:104px;height:104px;flex:0 0 auto}
+@media(max-width:980px){.seal{width:64px;height:64px}.logo{gap:14px}}
+@media(max-width:600px){.seal{width:46px;height:46px}.logo,.js .logo{gap:10px;font-size:1.85rem}.logo small,.js .logo small{font-size:.95rem}.mb{padding:0 12px;gap:8px;min-height:42px;font-size:1.1rem}}
