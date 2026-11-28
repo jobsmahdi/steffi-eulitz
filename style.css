@@ -79,3 +79,15 @@ footer p{font-size:1.1rem}
 .seal{width:104px;height:104px;flex:0 0 auto}
 @media(max-width:980px){.seal{width:64px;height:64px}.logo{gap:14px}}
 @media(max-width:600px){.seal{width:46px;height:46px}.logo,.js .logo{gap:10px;font-size:1.85rem}.logo small,.js .logo small{font-size:.95rem}.mb{padding:0 12px;gap:8px;min-height:42px;font-size:1.1rem}}
+
+/* Heading to content spacing, bio layout, language bars */
+.two h3{margin:1.4em 0 .7em}
+.bio{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:32px;align-items:start;margin-bottom:1.4em}
+.bio p{margin:0}
+.bio img.p{order:2;float:none;margin:0;width:100%;max-width:none}
+.lang{margin:0 0 22px}.lang:last-child{margin:0}
+.ln{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.ln b{font-size:1.3rem}.ln span{font-size:1.15rem;color:#4b5565}
+.bar{height:10px;background:#dfe3dc;border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:var(--b)}
+@media(max-width:760px){.bio{grid-template-columns:1fr;gap:20px}.bio img.p{order:0;max-width:340px}}
+@media(max-width:600px){.ln b{font-size:1.15rem}.ln span{font-size:1.05rem}}
