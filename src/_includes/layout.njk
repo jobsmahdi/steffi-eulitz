@@ -1,0 +1,63 @@
+{%- set t = ui[lang] -%}
+{%- set all = collections.all -%}
+{%- set address = settings.street ~ ", " ~ settings.zip ~ " " ~ settings.city -%}
+{%- set hasMap = (sections | selectattr("map") | length) if sections else 0 -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="preload" href="/fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className+=" js"</script>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+{%- if settings.siteUrl %}
+<link rel="canonical" href="{{ settings.siteUrl }}{{ page.url }}">
+{%- for l in ["de","en","es"] %}
+<link rel="alternate" hreflang="{{ l }}" href="{{ settings.siteUrl }}{{ all | altUrl(key, l) }}">
+{%- endfor %}
+{%- endif %}
+</head>
+<body>
+<header><div class="hb"><a class="logo" href="{{ all | altUrl('home', lang) }}"><img class="seal" src="/logo.png" alt="" width="104" height="104"><span class="lt">{{ settings.name }}<small>{{ t.tagline }}</small></span></a>
+<button class="mb" type="button" aria-expanded="false" aria-controls="nav" data-open="{{ t.menu }}" data-close="{{ t.close }}"><span class="bars" aria-hidden="true"></span><span class="mt">{{ t.menu }}</span></button>
+<nav id="nav" aria-label="{{ t.navLabel }}"><ul class="nv">
+{%- for p in all | navFor(lang) %}
+<li><a class="top" href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.data.nav }}</a></li>
+{%- endfor %}
+</ul></nav></div></header>
+<main>
+{%- if hero %}
+<div class="w hero"><div><h1>{{ h1 }}</h1>{% if lead %}<p class="lead">{{ lead }}</p>{% endif %}<a class="btn" href="{{ settings.bookingUrl }}" target="_blank" rel="noopener">{{ t.book }}</a><a class="btn o" href="tel:{{ settings.phoneHref }}">{{ t.call }}</a></div><img src="{{ settings.photo }}" alt="{{ t.photoAlt }}" width="484" height="605"></div>
+{%- else %}
+<div class="w"><h1>{{ h1 }}</h1>{% if lead %}<p class="lead">{{ lead }}</p>{% endif %}</div>
+{%- endif %}
+{%- if text %}
+<div class="w">{{ text | md | safe }}</div>
+{%- endif %}
+{%- if faq %}
+<div class="w">{% for f in faq %}<details><summary>{{ f.question }}</summary>{{ f.answer | md | safe }}</details>{% endfor %}</div>
+{%- endif %}
+{%- for s in sections %}
+<section class="w two"{% if s.id %} id="{{ s.id }}"{% endif %}><h2>{{ s.heading }}</h2><div>
+{%- if s.photo %}<div class="bio"><div>{{ s.body | md | safe }}</div><img class="p" src="{{ settings.photo }}" alt="{{ t.photoAlt }}" width="484" height="605"></div>
+{%- elif s.langs %}{% for l in s.langs %}<div class="lang"><div class="ln"><b>{{ l.name }}</b><span>{{ l.level }}</span></div><div class="bar" role="img" aria-label="{{ l.name }}: {{ l.level }}"><i style="width:{{ l.percent }}%"></i></div></div>{% endfor %}
+{%- else %}{{ s.body | md | safe }}{% endif %}
+{%- if s.button %}<a class="btn" href="{{ settings.bookingUrl }}" target="_blank" rel="noopener">{{ s.button }}</a>{% endif %}
+{%- if s.map %}
+<div class="map" id="map" data-q="{{ address | urlencode }}" data-lang="{{ lang }}" data-title="{{ t.mapTitle }}: {{ address }}"><div class="mp"><p>{{ t.mapText }} <a href="{{ all | altUrl('privacy', lang) }}">{{ t.mapPrivacy }}</a>.</p><button class="btn mapbtn" type="button" id="mapbtn" hidden>{{ t.mapLoad }}</button><a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query={{ address | urlencode }}" target="_blank" rel="noopener">{{ t.mapOpen }}</a></div></div>
+{%- endif %}
+</div></section>
+{%- endfor %}
+{%- if band %}
+<div class="band"><div class="w"><h2>{{ band.heading }}</h2><p>{{ band.text }}</p><a class="btn" href="{{ settings.bookingUrl }}" target="_blank" rel="noopener">{{ band.button }}</a><a class="btn o" href="tel:{{ settings.phoneHref }}">{{ t.call }}</a></div></div>
+{%- endif %}
+</main>
+<footer><div class="w"><p><b>{{ settings.name }}, {{ t.title }}</b><br>{{ address }}, {{ t.phoneAbbr }} <a style="margin:0" href="tel:{{ settings.phoneHref }}">{{ settings.phone | nbsp }}</a>, <a style="margin:0" href="mailto:{{ settings.email }}">{{ settings.email }}</a></p>
+<p>{% for p in all | footerFor(lang) %}<a href="{{ p.url }}">{{ p.data.nav or p.data.h1 }}</a>{% endfor %}{% for l in [{"c":"de","n":"Deutsch"},{"c":"en","n":"English"},{"c":"es","n":"Español"}] %}<a href="{{ all | altUrl(key, l.c) }}" hreflang="{{ l.c }}" lang="{{ l.c }}"{% if l.c == lang %} aria-current="true"{% endif %}>{{ l.n }}</a>{% endfor %}</p></div></footer>
+<script src="/menu.js"></script>
+{%- if hasMap %}<script src="/maps.js"></script>{% endif %}
+</body></html>

@@ -1,0 +1,7 @@
+{
+  "name": "kanzlei-eulitz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "eleventy", "start": "eleventy --serve" },
+  "dependencies": { "@11ty/eleventy": "^3.0.0", "js-yaml": "^4.1.0", "markdown-it": "^14.1.0" }
+}

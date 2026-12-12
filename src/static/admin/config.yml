@@ -1,0 +1,134 @@
+# Decap CMS configuration. Replace the three values marked CHANGE ME.
+backend:
+  name: github
+  repo: CHANGE-ME-GITHUB-USER/CHANGE-ME-REPOSITORY   # CHANGE ME, e.g. maria-muster/kanzlei-website
+  branch: main                                        # CHANGE ME if your branch is called differently
+  base_url: https://CHANGE-ME-YOUR-DOMAIN             # CHANGE ME, e.g. https://www.kanzlei-eulitz.de
+locale: de
+media_folder: src/static/uploads
+public_folder: /uploads
+
+collections:
+  - name: pages_de
+    label: "Seiten: Deutsch"
+    folder: src/content/de
+    extension: md
+    format: frontmatter
+    create: false
+    delete: false
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields: &page_fields
+      - {label: "Seitentitel (Browser-Tab und Google)", name: title, widget: string}
+      - {label: "Beschreibung für Google (ca. 150 Zeichen)", name: description, widget: text}
+      - {label: "Name im Menü", name: nav, widget: string, required: false}
+      - {label: "Überschrift der Seite", name: h1, widget: string}
+      - {label: "Einleitung unter der Überschrift", name: lead, widget: text, required: false}
+      - label: "Abschnitte"
+        name: sections
+        widget: list
+        required: false
+        summary: "{{fields.heading}}"
+        fields:
+          - {label: "Überschrift", name: heading, widget: string}
+          - {label: "Text", name: body, widget: markdown, required: false}
+          - {label: "Mit Foto anzeigen (Seite Über mich)", name: photo, widget: boolean, default: false, required: false}
+          - {label: "Termin-Button unter dem Text, Beschriftung", name: button, widget: string, required: false}
+          - {label: "Karte anzeigen (nur Seite Kontakt)", name: map, widget: boolean, default: false, required: false}
+          - {label: "Link-Anker (nicht ändern, Links verweisen darauf)", name: id, widget: string, required: false}
+          - label: "Sprachkenntnisse (nur Seite Über mich)"
+            name: langs
+            widget: list
+            required: false
+            summary: "{{fields.name}}: {{fields.level}}"
+            fields:
+              - {label: "Sprache", name: name, widget: string}
+              - {label: "Niveau", name: level, widget: string}
+              - {label: "Balken in Prozent", name: percent, widget: number, value_type: int, min: 0, max: 100}
+      - label: "Häufige Fragen (nur Seite FAQ)"
+        name: faq
+        widget: list
+        required: false
+        summary: "{{fields.question}}"
+        fields:
+          - {label: "Frage", name: question, widget: string}
+          - {label: "Antwort", name: answer, widget: markdown}
+      - {label: "Text (Impressum und Datenschutz). Gelb markiert: [[Text]]", name: text, widget: markdown, required: false}
+      - label: "Farbiger Bereich am Seitenende"
+        name: band
+        widget: object
+        required: false
+        fields:
+          - {label: "Überschrift", name: heading, widget: string}
+          - {label: "Text", name: text, widget: text}
+          - {label: "Beschriftung des Termin-Buttons", name: button, widget: string}
+      - {name: permalink, widget: hidden}
+      - {name: key, widget: hidden}
+      - {name: order, widget: hidden}
+      - {name: hero, widget: hidden, required: false}
+      - {name: footer, widget: hidden, required: false}
+
+  - name: pages_en
+    label: "Seiten: English"
+    folder: src/content/en
+    extension: md
+    format: frontmatter
+    create: false
+    delete: false
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields: *page_fields
+
+  - name: pages_es
+    label: "Seiten: Español"
+    folder: src/content/es
+    extension: md
+    format: frontmatter
+    create: false
+    delete: false
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields: *page_fields
+
+  - name: settings
+    label: "Einstellungen"
+    files:
+      - label: "Kanzlei-Daten (Adresse, Telefon, Termin-Link, Foto)"
+        name: settings
+        file: src/_data/settings.yml
+        fields:
+          - {label: "Name", name: name, widget: string}
+          - {label: "Straße und Hausnummer", name: street, widget: string}
+          - {label: "Postleitzahl", name: zip, widget: string}
+          - {label: "Stadt", name: city, widget: string}
+          - {label: "Telefon (Anzeige)", name: phone, widget: string}
+          - {label: "Telefon (nur Ziffern mit +49, ohne Leerzeichen, für den Anruf-Link)", name: phoneHref, widget: string}
+          - {label: "E-Mail", name: email, widget: string}
+          - {label: "Link zur Terminbuchung (meetergo)", name: bookingUrl, widget: string}
+          - {label: "Adresse der Website (z. B. https://www.beispiel.de, ohne Schrägstrich am Ende)", name: siteUrl, widget: string, required: false}
+          - {label: "Foto", name: photo, widget: image}
+      - label: "Feste Texte (Menü, Buttons, Karte, Fußzeile)"
+        name: ui
+        file: src/_data/ui.yml
+        fields:
+          - label: "Deutsch"
+            name: de
+            widget: object
+            collapsed: true
+            fields: &ui_fields
+              - {label: "Untertitel unter dem Namen", name: tagline, widget: string}
+              - {label: "Berufsbezeichnung (Fußzeile)", name: title, widget: string}
+              - {label: "Beschriftung Menü (Screenreader)", name: navLabel, widget: string}
+              - {label: "Menü-Knopf: öffnen", name: menu, widget: string}
+              - {label: "Menü-Knopf: schließen", name: close, widget: string}
+              - {label: "Button: Termin buchen", name: book, widget: string}
+              - {label: "Button: Anrufen", name: call, widget: string}
+              - {label: "Foto-Beschreibung", name: photoAlt, widget: string}
+              - {label: "Abkürzung Telefon", name: phoneAbbr, widget: string}
+              - {label: "Karte: Hinweistext", name: mapText, widget: text}
+              - {label: "Karte: Name der Datenschutz-Seite", name: mapPrivacy, widget: string}
+              - {label: "Karte: Button laden", name: mapLoad, widget: string}
+              - {label: "Karte: Link Google Maps", name: mapOpen, widget: string}
+              - {label: "Karte: Titel", name: mapTitle, widget: string}
+          - {label: "English", name: en, widget: object, collapsed: true, fields: *ui_fields}
+          - {label: "Español", name: es, widget: object, collapsed: true, fields: *ui_fields}

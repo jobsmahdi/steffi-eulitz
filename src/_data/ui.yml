@@ -1,0 +1,45 @@
+de:
+  tagline: Rechtsanwältin für Sozialrecht und Medizinrecht, Dortmund
+  title: Rechtsanwältin
+  navLabel: Hauptmenü
+  menu: Menü
+  close: Schließen
+  book: Termin buchen
+  call: Anrufen
+  photoAlt: Rechtsanwältin Steffi Eulitz
+  phoneAbbr: Tel.
+  mapText: Die Karte wird erst nach Ihrem Klick von Google geladen. Dabei werden Daten an Google übertragen, siehe
+  mapPrivacy: Datenschutz
+  mapLoad: Karte laden
+  mapOpen: In Google Maps öffnen
+  mapTitle: Karte
+en:
+  tagline: Attorney for social law and medical law, Dortmund
+  title: Rechtsanwältin (attorney-at-law)
+  navLabel: Main menu
+  menu: Menu
+  close: Close
+  book: Book an appointment
+  call: Call
+  photoAlt: Attorney Steffi Eulitz
+  phoneAbbr: Tel.
+  mapText: The map is only loaded by Google after you click. Data is then transmitted to Google, see
+  mapPrivacy: Privacy
+  mapLoad: Load map
+  mapOpen: Open in Google Maps
+  mapTitle: Map
+es:
+  tagline: Abogada de derecho social y derecho médico, Dortmund
+  title: Rechtsanwältin (abogada)
+  navLabel: Menú principal
+  menu: Menú
+  close: Cerrar
+  book: Reservar cita
+  call: Llamar
+  photoAlt: Abogada Steffi Eulitz
+  phoneAbbr: Tel.
+  mapText: El mapa solo se carga desde Google después de que usted haga clic. Entonces se transmiten datos a Google, véase
+  mapPrivacy: Privacidad
+  mapLoad: Cargar mapa
+  mapOpen: Abrir en Google Maps
+  mapTitle: Mapa
