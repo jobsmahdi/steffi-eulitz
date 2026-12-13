@@ -1,8 +1,4 @@
 ---
-permalink: /es/aviso-legal/
-key: imprint
-order: 7
-footer: true
 title: "Aviso legal (Impressum), Steffi Eulitz"
 description: "Aviso legal del despacho de Steffi Eulitz, abogada, Dortmund."
 h1: Aviso legal

@@ -1,7 +1,4 @@
 ---
-permalink: /es/sobre-mi/
-key: about
-order: 3
 nav: Sobre mí
 title: "Sobre Steffi Eulitz, abogada y antigua jueza de lo social"
 description: "Trayectoria de Steffi Eulitz: estudios en Halle, abogada en Berlín, jueza en el Tribunal Social de Dortmund, despacho propio desde diciembre de 2022. Charlas y publicaciones."

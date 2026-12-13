@@ -1,8 +1,4 @@
 ---
-permalink: /impressum/
-key: imprint
-order: 7
-footer: true
 title: "Impressum, Steffi Eulitz"
 description: "Impressum der Kanzlei Steffi Eulitz, Rechtsanwältin, Dortmund."
 h1: Impressum

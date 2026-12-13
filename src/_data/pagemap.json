@@ -1,0 +1,10 @@
+{
+  "home":    {"order": 1, "hero": true,   "slugs": {"de": "/",              "en": "/en/",                  "es": "/es/"}},
+  "focus":   {"order": 2,                 "slugs": {"de": "/schwerpunkt/",   "en": "/en/practice-areas/",   "es": "/es/areas-de-trabajo/"}},
+  "about":   {"order": 3,                 "slugs": {"de": "/uebermich/",     "en": "/en/about/",            "es": "/es/sobre-mi/"}},
+  "costs":   {"order": 4,                 "slugs": {"de": "/kosten/",        "en": "/en/costs/",            "es": "/es/costes/"}},
+  "faq":     {"order": 5,                 "slugs": {"de": "/faq/",           "en": "/en/faq/",              "es": "/es/preguntas-frecuentes/"}},
+  "contact": {"order": 6,                 "slugs": {"de": "/kontakt/",       "en": "/en/contact/",          "es": "/es/contacto/"}},
+  "imprint": {"order": 7, "footer": true, "slugs": {"de": "/impressum/",     "en": "/en/legal-notice/",     "es": "/es/aviso-legal/"}},
+  "privacy": {"order": 8, "footer": true, "slugs": {"de": "/datenschutz/",   "en": "/en/privacy/",          "es": "/es/privacidad/"}}
+}

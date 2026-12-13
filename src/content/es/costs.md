@@ -1,7 +1,4 @@
 ---
-permalink: /es/costes/
-key: costs
-order: 4
 nav: Costes
 title: "Costes y procedimiento, abogada Steffi Eulitz Dortmund"
 description: "Cómo se desarrolla una consulta y qué opciones hay con los costes: Beratungshilfe, justicia gratuita (Prozesskostenhilfe) y seguro de defensa jurídica."

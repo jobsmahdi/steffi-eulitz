@@ -1,9 +1,5 @@
 ---
-permalink: /en/
-key: home
-order: 1
 nav: Home
-hero: true
 title: "Steffi Eulitz, social law attorney in Dortmund"
 description: "Attorney Steffi Eulitz in Dortmund: help with Bürgergeld, Jobcenter decisions and medical cannabis claims. Former social court judge. Consultations in English."
 h1: "Your rights against the Jobcenter and your health insurer"

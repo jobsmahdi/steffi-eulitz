@@ -1,7 +1,4 @@
 ---
-permalink: /es/areas-de-trabajo/
-key: focus
-order: 2
 nav: Áreas de trabajo
 title: "Derecho social y derecho médico, abogada Steffi Eulitz Dortmund"
 description: "Áreas de trabajo de la abogada Steffi Eulitz en Dortmund: Bürgergeld, renta básica y Jobcenter, y cannabis medicinal frente a la caja de enfermedad."

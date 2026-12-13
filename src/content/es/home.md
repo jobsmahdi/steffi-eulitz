@@ -1,9 +1,5 @@
 ---
-permalink: /es/
-key: home
-order: 1
 nav: Inicio
-hero: true
 title: "Steffi Eulitz, abogada de derecho social en Dortmund"
 description: "Abogada Steffi Eulitz en Dortmund: ayuda con Bürgergeld, decisiones del Jobcenter y cannabis medicinal. Consultas en español."
 h1: "Sus derechos frente al Jobcenter y la caja de enfermedad"

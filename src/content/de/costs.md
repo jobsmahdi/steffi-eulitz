@@ -1,7 +1,4 @@
 ---
-permalink: /kosten/
-key: costs
-order: 4
 nav: Kosten
 title: "Kosten und Ablauf, Rechtsanwältin Steffi Eulitz Dortmund"
 description: "So läuft eine Beratung ab und welche Möglichkeiten es bei den Kosten gibt: Beratungshilfe, Prozesskostenhilfe und Rechtsschutzversicherung."

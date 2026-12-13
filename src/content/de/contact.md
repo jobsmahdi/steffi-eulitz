@@ -1,7 +1,4 @@
 ---
-permalink: /kontakt/
-key: contact
-order: 6
 nav: Kontakt
 title: "Kontakt und Termin, Rechtsanwältin Steffi Eulitz Dortmund"
 description: "Termin bei Rechtsanwältin Steffi Eulitz, Ostenhellweg 62, Dortmund, nach Vereinbarung in der Kanzlei oder per Videotermin."

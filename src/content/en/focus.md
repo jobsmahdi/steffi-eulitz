@@ -1,7 +1,4 @@
 ---
-permalink: /en/practice-areas/
-key: focus
-order: 2
 nav: Practice areas
 title: "Social law and medical law, attorney Steffi Eulitz Dortmund"
 description: "Practice areas of attorney Steffi Eulitz in Dortmund: Bürgergeld, basic income support and Jobcenter matters, and medical cannabis claims against health insurers."

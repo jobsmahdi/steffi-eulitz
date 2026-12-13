@@ -1,7 +1,4 @@
 ---
-permalink: /es/preguntas-frecuentes/
-key: faq
-order: 5
 nav: Preguntas frecuentes
 title: "Preguntas frecuentes, abogada Steffi Eulitz"
 description: "Respuestas sobre plazos de recurso, costes, citas por videollamada y procedimientos urgentes frente al Jobcenter y la caja de enfermedad."

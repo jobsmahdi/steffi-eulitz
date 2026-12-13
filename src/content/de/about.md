@@ -1,7 +1,4 @@
 ---
-permalink: /uebermich/
-key: about
-order: 3
 nav: Über mich
 title: "Über Steffi Eulitz, Rechtsanwältin und ehemalige Sozialrichterin"
 description: "Werdegang von Steffi Eulitz: Studium in Halle, Anwältin in Berlin, Richterin am Sozialgericht Dortmund, eigene Kanzlei seit Dezember 2022. Vorträge und Veröffentlichungen."

@@ -1,8 +1,4 @@
 ---
-permalink: /es/privacidad/
-key: privacy
-order: 8
-footer: true
 title: "Política de privacidad, Steffi Eulitz"
 description: "Política de privacidad del sitio web de la abogada Steffi Eulitz."
 h1: Política de privacidad

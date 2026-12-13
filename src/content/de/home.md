@@ -1,9 +1,5 @@
 ---
-permalink: /
-key: home
-order: 1
 nav: Start
-hero: true
 title: "Steffi Eulitz, Rechtsanwältin für Sozialrecht in Dortmund"
 description: "Rechtsanwältin Steffi Eulitz in Dortmund: Hilfe bei Bürgergeld, Jobcenter und Krankenkasse. Ehemalige Sozialrichterin. Termine auch per Video."
 h1: "Ihr Recht gegenüber Jobcenter und Krankenkasse"

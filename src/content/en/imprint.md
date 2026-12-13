@@ -1,8 +1,4 @@
 ---
-permalink: /en/legal-notice/
-key: imprint
-order: 7
-footer: true
 title: "Legal notice (Impressum), Steffi Eulitz"
 description: "Legal notice of the law practice of Steffi Eulitz, attorney, Dortmund."
 h1: Legal notice

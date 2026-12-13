@@ -1,7 +1,4 @@
 ---
-permalink: /en/costs/
-key: costs
-order: 4
 nav: Costs
 title: "Costs and process, attorney Steffi Eulitz Dortmund"
 description: "How a consultation works and what options there are for the costs: advice assistance, legal aid and legal expenses insurance."

@@ -1,7 +1,4 @@
 ---
-permalink: /es/contacto/
-key: contact
-order: 6
 nav: Contacto
 title: "Contacto y citas, abogada Steffi Eulitz Dortmund"
 description: "Cita con la abogada Steffi Eulitz, Ostenhellweg 62, Dortmund, previo acuerdo en el despacho o por videollamada."

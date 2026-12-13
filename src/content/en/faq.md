@@ -1,7 +1,4 @@
 ---
-permalink: /en/faq/
-key: faq
-order: 5
 nav: FAQ
 title: "Frequently asked questions, attorney Steffi Eulitz"
 description: "Answers on objection deadlines, costs, video appointments and urgent proceedings against the Jobcenter and health insurers."

@@ -1,8 +1,4 @@
 ---
-permalink: /datenschutz/
-key: privacy
-order: 8
-footer: true
 title: "Datenschutz, Steffi Eulitz"
 description: "Datenschutzerklärung der Website von Rechtsanwältin Steffi Eulitz."
 h1: Datenschutz

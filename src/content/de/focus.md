@@ -1,7 +1,4 @@
 ---
-permalink: /schwerpunkt/
-key: focus
-order: 2
 nav: Schwerpunkt
 title: "Schwerpunkt Sozialrecht und Medizinrecht, Rechtsanwältin Steffi Eulitz Dortmund"
 description: "Schwerpunkte von Rechtsanwältin Steffi Eulitz in Dortmund: Bürgergeld, Grundsicherung und Jobcenter sowie medizinisches Cannabis gegenüber der Krankenkasse."
