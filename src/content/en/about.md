@@ -1,4 +1,7 @@
 ---
+permalink: /en/about/
+key: about
+order: 3
 nav: About me
 title: "About Steffi Eulitz, attorney and former social court judge"
 description: "Career of Steffi Eulitz: studies in Halle, attorney in Berlin, judge at the Social Court of Dortmund, own practice since December 2022. Talks and publications."

@@ -1,4 +1,7 @@
 ---
+permalink: /en/contact/
+key: contact
+order: 6
 nav: Contact
 title: "Contact and appointments, attorney Steffi Eulitz Dortmund"
 description: "Make an appointment with attorney Steffi Eulitz, Ostenhellweg 62, Dortmund, at the office or by video call."

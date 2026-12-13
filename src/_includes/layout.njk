@@ -58,6 +58,6 @@
 </main>
 <footer><div class="w"><p><b>{{ settings.name }}, {{ t.title }}</b><br>{{ address }}, {{ t.phoneAbbr }} <a style="margin:0" href="tel:{{ settings.phoneHref }}">{{ settings.phone | nbsp }}</a>, <a style="margin:0" href="mailto:{{ settings.email }}">{{ settings.email }}</a></p>
 <p>{% for p in all | footerFor(lang) %}<a href="{{ p.url }}">{{ p.data.nav or p.data.h1 }}</a>{% endfor %}{% for l in [{"c":"de","n":"Deutsch"},{"c":"en","n":"English"},{"c":"es","n":"Español"}] %}<a href="{{ all | altUrl(key, l.c) }}" hreflang="{{ l.c }}" lang="{{ l.c }}"{% if l.c == lang %} aria-current="true"{% endif %}>{{ l.n }}</a>{% endfor %}</p></div></footer>
-<script src="/menu.js"></script>
+<script src="/menu.js"></script><script src="/cursor.js"></script>
 {%- if hasMap %}<script src="/maps.js"></script>{% endif %}
 </body></html>

@@ -1,4 +1,7 @@
 ---
+permalink: /faq/
+key: faq
+order: 5
 nav: FAQ
 title: "Häufige Fragen, Rechtsanwältin Steffi Eulitz"
 description: "Antworten zu Widerspruchsfrist, Kosten, Videotermin und Eilverfahren bei Jobcenter und Krankenkasse."
