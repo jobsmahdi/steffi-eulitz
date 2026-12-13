@@ -9,11 +9,11 @@ sections:
   - heading: Background
     photo: true
     body: >
-      I was born and raised in Leipzig. Social commitment has always been
-      important to me, and that is how I came to the legal profession. I studied
-      law in Halle (Saale) and did my legal traineeship in Magdeburg. I passed
-      both state examinations with above-average grades (Prädikat), the second
-      in early 2016. Social law was my focus already during my studies.
+      I was born and raised in köln. Social commitment has always been important
+      to me, and that is how I came to the legal profession. I studied law in
+      Halle (Saale) and did my legal traineeship in Magdeburg. I passed both
+      state examinations with above-average grades (Prädikat), the second in
+      early 2016. Social law was my focus already during my studies.
 
 
       * September 2017: admitted as an attorney
