@@ -1,8 +1,8 @@
 # Decap CMS configuration. Replace the values marked CHANGE ME.
 backend:
   name: github
-  repo: CHANGE-ME-GITHUB-USER/CHANGE-ME-REPOSITORY   # CHANGE ME, e.g. maria-muster/kanzlei-website
-  branch: main                                        # CHANGE ME if your branch is called differently
+  repo: jobsmahdi/steffi-eulitz
+  branch: main                                        
   base_url: https://steffi-eulitz.jobs-mahdi.workers.dev   # change this if you later use your own domain
 locale: de
 media_folder: src/static/uploads
